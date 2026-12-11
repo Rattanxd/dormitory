@@ -438,19 +438,6 @@ function render() {
             button('Invoice', () => {
                 invoice(record);
             }, actions);
-
-            // Reminders are only available for unpaid records
-            if (admin() && status(record) !== 'Paid') {
-                button('Remind', async () => {
-                    await api(
-                        'remind/' + record.id,
-                        'POST'
-                    );
-
-                    $('message').textContent =
-                        'Reminder sent.';
-                }, actions);
-            }
         }
     }
 }
