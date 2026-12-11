@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width,initial-scale=1" name="viewport"/>
+        <title>Dormitory Manager</title>
+        <link href="style.css" rel="stylesheet"/>
+    </head>
+    <body>
+        <header>
+            <h1>Dormitory Manager</h1>
+            <span id="identity"></span>
+            <button hidden id="logout">Log out</button>
+        </header>
+        <main>
+            <section id="login">
+                <h2>Welcome back</h2>
+                <form id="loginForm">
+                    <label>
+                        Email
+                        <input name="email" required type="email"/>
+                    </label>
+                    <label>
+                        Password
+                        <input name="password" required type="password"/>
+                    </label>
+                    <button>Sign in</button>
+                </form>
+            </section>
+            <section hidden id="workspace">
+                <nav id="nav"></nav>
+                <div id="stats"></div>
+                <h2 id="heading"></h2>
+                <div id="actions"></div>
+                <form hidden id="editor"></form>
+                <input id="search" placeholder="Search records"/>
+                <div class="tablewrap">
+                    <table id="records"></table>
+                </div>
+            </section>
+            <p id="message" role="status"></p>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
